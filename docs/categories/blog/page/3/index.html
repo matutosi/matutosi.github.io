@@ -136,18 +136,18 @@ if (!doNotTrack) {
 		概要 Nextcloud + Tailscale を組み合わせることで，DropBoxのようなオンラインストレージを自分でつくれるようだ．
  Nextcloud：オンラインストレージ Tailscale：VPN接続  まだちゃんとは使っていないが，動くようにはなった． ちゃんと使うときは別のPCにインストールするので，そのためのメモ．
 ホスト側の設定(Linuxのとき) Nextcloudのインストール方法は色々あるようだが，snapでのインストールが簡単みたい． snapがインストールされていないときは，次を実行する．
-sudo apt update sudo apt install snapd Nextcloudをインストールする．
+sudo apt updatesudo apt install snapd Nextcloudをインストールする．
 sudo snap install nextcloud ちょっと時間がかかるので待機する．
 インストールが終わったら，Nextcloudが動いているか確認する．
 snap services ifconfigが入っていないときは，インストールしておく
 sudo apt install net-tools ifconfigでIPアドレスを調べる． wlan0などの次の行の「inet 192.168.xxx.xxx」を確認しておく．
 ifconfig Tailscaleのインストールして，起動する．
-curl -fsSL https://tailscale.com/install.sh | sh sudo tailscale up GitHubやGoogleなどのアカウントでサインインする．
+curl -fsSL https://tailscale.com/install.sh | shsudo tailscale up GitHubやGoogleなどのアカウントでサインインする．
 Tailscaleの管理画面での設定する．
  「DNS」タブでMagicDNSを有効にする 「HTTPS Certificates」でHTTPSを有効にする  Tailscaleのドメイン名（例: &lt;machine_name&gt;.tail.ts.net）の取得
 &lt;machine_name&gt;とは，tailscaleのMachinesとDNSに表示される内容と同じ．
 Nextcloudの信頼できるドメイン設定とその他設定．
-sudo tailscale serve --bg --https=443 80 sudo nextcloud.occ config:system:set overwriteprotocol --value &#39;https&#39; sudo nextcloud.
+sudo tailscale serve --bg --https=443 80sudo nextcloud.occ config:system:set overwriteprotocol --value &#39;https&#39;sudo nextcloud.
 	</div>
 </article><article class="list__item post">
 	

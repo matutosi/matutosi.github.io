@@ -24,9 +24,9 @@
       <guid>https://matutosi.github.io/post/20260904/</guid>
       <description>Claude Codeで時々「How is Claude doing?」って聞かれる． だいたいうまく言っているので，Goodと返す． ただ， Remote Control をしているときに，「How is Claude doing?」は，リモートのもとで動いている実機にしか表示されない． リモート端末で色々と命令を送っても，反応してくれないのだが，状況がわからない． 要は，止まってしまったとしか見えない．
 そこで，settings.json で設定しておいた． これで大丈夫なはず．
- &amp;#34;env&amp;#34;: { &amp;#34;CLAUDE_CODE_DISABLE_FEEDBACK_SURVEY&amp;#34;: &amp;#34;1&amp;#34; } 追記：
+ &amp;#34;env&amp;#34;: {&amp;#34;CLAUDE_CODE_DISABLE_FEEDBACK_SURVEY&amp;#34;: &amp;#34;1&amp;#34;} 追記：
 その後，worktree作成の同意を求めるため同様のことが起こったので，ついでに設定しておいた．
- &amp;#34;permissions&amp;#34;: { &amp;#34;allow&amp;#34;: [ &amp;#34;Bash(git worktree:*)&amp;#34;, &amp;#34;Bash(git add:*)&amp;#34; ] } </description>
+ &amp;#34;permissions&amp;#34;: {&amp;#34;allow&amp;#34;: [&amp;#34;Bash(git worktree:*)&amp;#34;,&amp;#34;Bash(git add:*)&amp;#34;]} </description>
     </item>
     
     <item>
@@ -124,7 +124,7 @@ ClaudeCodeにディレクトリの状況を確認してもらって，次にす�
       <guid>https://matutosi.github.io/post/20260502/</guid>
       <description>マイナンバーカードの受け取りにいった． 暗証番号の設定時のソフトウェア・キーボードの配列がQWERTY配列でなかった． 探すのがしんどかった．
 ちなみに，以下の配列
-ABCDEFGHI JKLMNOPQR STUVWXYZ </description>
+ABCDEFGHIJKLMNOPQRSTUVWXYZ </description>
     </item>
     
     <item>
@@ -168,8 +168,8 @@ powershell -command &amp;#34;Get-PnpDevice | Where-Object {$_.FriendlyName -like
       
       <guid>https://matutosi.github.io/post/20260407/</guid>
       <description>Windowsでキーボードをカスタマイズする方法の1つにレジストリを使う方法がある． Ctrl を小指で押そうとすると，つりそうになるので，Caps を Ctrl として使っている． その他色々と変更していて，変更内容は以下のとおり．
-Windows Registry Editor Version 5.00 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout] &amp;#34;Scancode Map&amp;#34;=- &amp;#34;Scancode Map&amp;#34;=hex:\ 00,00,00,00,00,00,00,00,\ 09,00,00,00,\	9個変換(最終行のターミネーターを含む) 5b,e0,7b,00,\	Windows	&amp;lt;- 無変換 7b,00,70,00,\	無変換	&amp;lt;- カタカナ/ひらがな 1D,00,38,e0,\	L-Ctrl	&amp;lt;- Alt(右) 1D,00,3A,00,\	L-Ctrl	&amp;lt;- Caps 47,e0,49,e0,\	Home	&amp;lt;- PgUp 4f,e0,51,e0,\	End	&amp;lt;- PgDn 49,e0,47,e0,\	PgUp	&amp;lt;- Home 51,e0,4f,e0,\	PgDn	&amp;lt;- End 00,00,00,00 以下を実行すると，レジストリにキーボードの変更が
- 次の内容をkeyboard.reg 等のファイル名で保存する ダブルクリックする 再起動する  Windows Registry Editor Version 5.00 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout] &amp;#34;Scancode Map&amp;#34;=- &amp;#34;Scancode Map&amp;#34;=hex:\ 00,00,00,00,00,00,00,00,\ 09,00,00,00,\ 5b,e0,7b,00,\ 7b,00,70,00,\ 1D,00,38,e0,\ 1D,00,3A,00,\ 47,e0,49,e0,\ 4f,e0,51,e0,\ 49,e0,47,e0,\ 51,e0,4f,e0,\ 00,00,00,00 キーボードをもとに戻すには，以下の内容を実行する．</description>
+Windows Registry Editor Version 5.00[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout]&amp;#34;Scancode Map&amp;#34;=-&amp;#34;Scancode Map&amp;#34;=hex:\00,00,00,00,00,00,00,00,\09,00,00,00,\	9個変換(最終行のターミネーターを含む)5b,e0,7b,00,\	Windows	&amp;lt;- 無変換7b,00,70,00,\	無変換	&amp;lt;- カタカナ/ひらがな1D,00,38,e0,\	L-Ctrl	&amp;lt;- Alt(右)1D,00,3A,00,\	L-Ctrl	&amp;lt;- Caps47,e0,49,e0,\	Home	&amp;lt;- PgUp4f,e0,51,e0,\	End	&amp;lt;- PgDn49,e0,47,e0,\	PgUp	&amp;lt;- Home51,e0,4f,e0,\	PgDn	&amp;lt;- End00,00,00,00 以下を実行すると，レジストリにキーボードの変更が
+ 次の内容をkeyboard.reg 等のファイル名で保存する ダブルクリックする 再起動する  Windows Registry Editor Version 5.00[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout]&amp;#34;Scancode Map&amp;#34;=-&amp;#34;Scancode Map&amp;#34;=hex:\00,00,00,00,00,00,00,00,\09,00,00,00,\5b,e0,7b,00,\7b,00,70,00,\1D,00,38,e0,\1D,00,3A,00,\47,e0,49,e0,\4f,e0,51,e0,\49,e0,47,e0,\51,e0,4f,e0,\00,00,00,00 キーボードをもとに戻すには，以下の内容を実行する．</description>
     </item>
     
     <item>
@@ -251,18 +251,18 @@ start ms-cxh:localonly  https://www.youtube.com/watch?v=r0umX3bwAzo&amp;amp;t=20
       <description>概要 Nextcloud + Tailscale を組み合わせることで，DropBoxのようなオンラインストレージを自分でつくれるようだ．
  Nextcloud：オンラインストレージ Tailscale：VPN接続  まだちゃんとは使っていないが，動くようにはなった． ちゃんと使うときは別のPCにインストールするので，そのためのメモ．
 ホスト側の設定(Linuxのとき) Nextcloudのインストール方法は色々あるようだが，snapでのインストールが簡単みたい． snapがインストールされていないときは，次を実行する．
-sudo apt update sudo apt install snapd Nextcloudをインストールする．
+sudo apt updatesudo apt install snapd Nextcloudをインストールする．
 sudo snap install nextcloud ちょっと時間がかかるので待機する．
 インストールが終わったら，Nextcloudが動いているか確認する．
 snap services ifconfigが入っていないときは，インストールしておく
 sudo apt install net-tools ifconfigでIPアドレスを調べる． wlan0などの次の行の「inet 192.168.xxx.xxx」を確認しておく．
 ifconfig Tailscaleのインストールして，起動する．
-curl -fsSL https://tailscale.com/install.sh | sh sudo tailscale up GitHubやGoogleなどのアカウントでサインインする．
+curl -fsSL https://tailscale.com/install.sh | shsudo tailscale up GitHubやGoogleなどのアカウントでサインインする．
 Tailscaleの管理画面での設定する．
  「DNS」タブでMagicDNSを有効にする 「HTTPS Certificates」でHTTPSを有効にする  Tailscaleのドメイン名（例: &amp;lt;machine_name&amp;gt;.tail.ts.net）の取得
 &amp;lt;machine_name&amp;gt;とは，tailscaleのMachinesとDNSに表示される内容と同じ．
 Nextcloudの信頼できるドメイン設定とその他設定．
-sudo tailscale serve --bg --https=443 80 sudo nextcloud.occ config:system:set overwriteprotocol --value &amp;#39;https&amp;#39; sudo nextcloud.</description>
+sudo tailscale serve --bg --https=443 80sudo nextcloud.occ config:system:set overwriteprotocol --value &amp;#39;https&amp;#39;sudo nextcloud.</description>
     </item>
     
     <item>
@@ -422,7 +422,7 @@ Pythonではpdfplumberが良さそう． これは Anssi Nurminen&amp;rsquo;s �
       <guid>https://matutosi.github.io/post/20250822/</guid>
       <description>Windowsで[PrtSc]キーを押したときに出てくる「四角形」とか「ウィンドウ」とかを選ぶウィンドウの画像を使いたいと思った． この画面を撮影しようとすると，消えてしまってうまくいかない．
 そこで，screenshotパッケージで使っている screenshot.exe とcmdでのスリープを活用して撮影することにした．
- https://matutosi.github.io/screenshot/  REM screenshot.bat REM Windowsでスクリーンショット画像を撮影するときに出てくる画像のスクリーンショットを撮影する方法 REM 普通なら，スクリーンショットを撮影するときに消えてしまうので，うまくいかない REM cmd timeout でスリープさせている間に，スクリーンショットの画像を出して REM screenshot パッケージの実行ファイル(screenshot.exe)でスクリーンショットをとる timeout 10 REM 10秒スリープ：時間が短いときは適宜増やす screenshot.exe screenshot_icon.png  screenshot.exe のファイルのあるディレクトリに上のコードを screenshot.bat という名前で保存する screenshot.bat の起動する [PrtSc]を押してスクリーンショットを撮影したい画面にする しばし待機する screenshot_icon.png という画像が保存される  </description>
+ https://matutosi.github.io/screenshot/  REM screenshot.batREM Windowsでスクリーンショット画像を撮影するときに出てくる画像のスクリーンショットを撮影する方法REM 普通なら，スクリーンショットを撮影するときに消えてしまうので，うまくいかないREM cmd timeout でスリープさせている間に，スクリーンショットの画像を出してREM screenshot パッケージの実行ファイル(screenshot.exe)でスクリーンショットをとるtimeout 10 REM 10秒スリープ：時間が短いときは適宜増やすscreenshot.exe screenshot_icon.png  screenshot.exe のファイルのあるディレクトリに上のコードを screenshot.bat という名前で保存する screenshot.bat の起動する [PrtSc]を押してスクリーンショットを撮影したい画面にする しばし待機する screenshot_icon.png という画像が保存される  </description>
     </item>
     
     <item>
@@ -976,17 +976,6 @@ JavaScriptでいちから作り直しているが，こっちのほうが簡単�
       <guid>https://matutosi.github.io/post/20220608/</guid>
       <description>ひっそりとブログを再開，というか適当にメモを書く予定．
 とりあえず，HugoでthemeはMainraodで開始した． themeは変更の可能性あり．</description>
-    </item>
-    
-    <item>
-      <title>タイトル</title>
-      <link>https://matutosi.github.io/post/20269999/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://matutosi.github.io/post/20269999/</guid>
-      <description>文章
-文字列
- https://github.com/matutosi/  </description>
     </item>
     
   </channel>
