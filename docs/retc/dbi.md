@@ -55,11 +55,11 @@ dbListTables(con)
   # https://docs.aws.amazon.com/ja_jp/AmazonRDS/latest/UserGuide/CHAP_CommonTasks.Connect.html
   # con <- 
   #   dbConnect(RSQLite::SQLite(), 
-  #   username = "matutosi@gmail.com",
-  #   password = "yPXIHeGWXGmPabSiVx2LCopy",
-  #   host = "database-1.cd3bluovykft.ap-southeast-2.rds.amazonaws.com", 
+  #   username = "****",
+  #   password = "****",
+  #   host = "****", 
   #   port = 5432, # PostgreSQL
-  #   dbname = "database-1")
+  #   dbname = "****")
 ```
 
 ## 使い方
