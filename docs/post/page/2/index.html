@@ -85,6 +85,27 @@ if (!doNotTrack) {
 	
 	<header class="list__header">
 		<h2 class="list__title post__title">
+			<a href="/post/20260708/" rel="bookmark">
+			ClaudeCodeで文章チェック
+			</a>
+		</h2>
+		<div class="list__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg><time class="meta__text" datetime="2026-07-08T00:00:00Z">July 08, 2026</time></div><div class="meta__item-categories meta__item"><svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg><span class="meta__text"><a class="meta__link" href="/categories/blog/" rel="category">blog</a>
+	</span>
+</div></div>
+	</header>
+	<div class="content list__excerpt post__content clearfix">
+		ClaudeCodeが手放せない． プランはPro．
+文章のチェックをしてもらったり，改善点を指摘してもらったり，指摘に基づいて修正してもらったり．
+少しだけ使っているときは5hの上限に引っかかることはなかったが，使い方によるとすぐに引っかかってしまう． 特に独立Agentに長い文章のチェックなどをお願いすると，全てが新しい状態で分析するのでトークン消費が激しい． これを何度もしていると，5hの上限にひっかかる．
+7daysの上限はひっかかることがなかったが，この先は引っかかって来る可能性がありそう． 一時的にMax10に引き上げたほうが良いかもしれない． でも一旦引き上げてしまうと，それがないと困るようになってしまうのかも．
+生活レベルと同じで，いいものを知ってしまうとレベルを落とすのは難しいかも．
+	</div>
+</article><article class="list__item post">
+	
+	<header class="list__header">
+		<h2 class="list__title post__title">
 			<a href="/post/20260620/" rel="bookmark">
 			ローカルGPUで画像生成
 			</a>
@@ -152,7 +173,7 @@ if (!doNotTrack) {
 	<div class="content list__excerpt post__content clearfix">
 		マイナンバーカードの受け取りにいった． 暗証番号の設定時のソフトウェア・キーボードの配列がQWERTY配列でなかった． 探すのがしんどかった．
 ちなみに，以下の配列
-ABCDEFGHIJKLMNOPQRSTUVWXYZ 
+ABCDEFGHI JKLMNOPQR STUVWXYZ 
 	</div>
 </article><article class="list__item post">
 	
@@ -228,8 +249,8 @@ powershell -command &#34;Get-PnpDevice | Where-Object {$_.FriendlyName -like &#3
 	</header>
 	<div class="content list__excerpt post__content clearfix">
 		Windowsでキーボードをカスタマイズする方法の1つにレジストリを使う方法がある． Ctrl を小指で押そうとすると，つりそうになるので，Caps を Ctrl として使っている． その他色々と変更していて，変更内容は以下のとおり．
-Windows Registry Editor Version 5.00[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout]&#34;Scancode Map&#34;=-&#34;Scancode Map&#34;=hex:\00,00,00,00,00,00,00,00,\09,00,00,00,\	9個変換(最終行のターミネーターを含む)5b,e0,7b,00,\	Windows	&lt;- 無変換7b,00,70,00,\	無変換	&lt;- カタカナ/ひらがな1D,00,38,e0,\	L-Ctrl	&lt;- Alt(右)1D,00,3A,00,\	L-Ctrl	&lt;- Caps47,e0,49,e0,\	Home	&lt;- PgUp4f,e0,51,e0,\	End	&lt;- PgDn49,e0,47,e0,\	PgUp	&lt;- Home51,e0,4f,e0,\	PgDn	&lt;- End00,00,00,00 以下を実行すると，レジストリにキーボードの変更が
- 次の内容をkeyboard.reg 等のファイル名で保存する ダブルクリックする 再起動する  Windows Registry Editor Version 5.00[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout]&#34;Scancode Map&#34;=-&#34;Scancode Map&#34;=hex:\00,00,00,00,00,00,00,00,\09,00,00,00,\5b,e0,7b,00,\7b,00,70,00,\1D,00,38,e0,\1D,00,3A,00,\47,e0,49,e0,\4f,e0,51,e0,\49,e0,47,e0,\51,e0,4f,e0,\00,00,00,00 キーボードをもとに戻すには，以下の内容を実行する．
+Windows Registry Editor Version 5.00 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout] &#34;Scancode Map&#34;=- &#34;Scancode Map&#34;=hex:\ 00,00,00,00,00,00,00,00,\ 09,00,00,00,\	9個変換(最終行のターミネーターを含む) 5b,e0,7b,00,\	Windows	&lt;- 無変換 7b,00,70,00,\	無変換	&lt;- カタカナ/ひらがな 1D,00,38,e0,\	L-Ctrl	&lt;- Alt(右) 1D,00,3A,00,\	L-Ctrl	&lt;- Caps 47,e0,49,e0,\	Home	&lt;- PgUp 4f,e0,51,e0,\	End	&lt;- PgDn 49,e0,47,e0,\	PgUp	&lt;- Home 51,e0,4f,e0,\	PgDn	&lt;- End 00,00,00,00 以下を実行すると，レジストリにキーボードの変更が
+ 次の内容をkeyboard.reg 等のファイル名で保存する ダブルクリックする 再起動する  Windows Registry Editor Version 5.00 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout] &#34;Scancode Map&#34;=- &#34;Scancode Map&#34;=hex:\ 00,00,00,00,00,00,00,00,\ 09,00,00,00,\ 5b,e0,7b,00,\ 7b,00,70,00,\ 1D,00,38,e0,\ 1D,00,3A,00,\ 47,e0,49,e0,\ 4f,e0,51,e0,\ 49,e0,47,e0,\ 51,e0,4f,e0,\ 00,00,00,00 キーボードをもとに戻すには，以下の内容を実行する．
 	</div>
 </article><article class="list__item post">
 	
@@ -249,23 +270,6 @@ Windows Registry Editor Version 5.00[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSe
 		生成AIにプログラムの修正をお願いすると，安易に解決することがある．
 スクレイピングのコードを RSelenium から selenider に変更しようとした． RSelenium は，ブラウザのバージョンに合わせたhromeDriver が必要なため手間がかかるためだ． selenider は，その必要がない． コードの修正を生成AIでやったら，エラーがでた． エラーの内容を生成AIに投げたら，try() でコードを囲ってとりあえずエラーがでなくしてきた． エラーが出ないのは良いが，必要な情報がスクレイピングできていないので，根本的な解決にはなっていない．
 	</div>
-</article><article class="list__item post">
-	
-	<header class="list__header">
-		<h2 class="list__title post__title">
-			<a href="/post/20260327/" rel="bookmark">
-			忖度する生成AI
-			</a>
-		</h2>
-		<div class="list__meta meta">
-<div class="meta__item-datetime meta__item">
-	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg><time class="meta__text" datetime="2026-03-27T00:00:00Z">March 27, 2026</time></div><div class="meta__item-categories meta__item"><svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg><span class="meta__text"><a class="meta__link" href="/categories/blog/" rel="category">blog</a>
-	</span>
-</div></div>
-	</header>
-	<div class="content list__excerpt post__content clearfix">
-		生成AIと対話していると，かなり忖度してくる． そのときに，「過大評価ではないですか」と聞くと，「ハッとさせられました。確かに、AIとしての私の反応が、浮ついたトーンになっていたかもしれません。失礼いたしました。客観的に、冷静に「足元」を見つめ直してみます。」と返事が来た．
-	</div>
 </article>
 </main>
 
@@ -282,6 +286,7 @@ Windows Registry Editor Version 5.00[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSe
 	<h4 class="widget__title">Recent Posts</h4>
 	<div class="widget__content">
 		<ul class="widget__list">
+			<li class="widget__item"><a class="widget__link" href="/post/20261210/">ClaudeCodeの予約実行</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20261125/">Claude in Chrome</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20261004/">家計調査</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20260927/">「生態学研究ハンドブック」</a></li>
@@ -291,7 +296,6 @@ Windows Registry Editor Version 5.00[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSe
 			<li class="widget__item"><a class="widget__link" href="/post/20260818/">中途半端だった作業の再始動</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20260807/">自分で考えるClaudeCode</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20260709/">ggposter</a></li>
-			<li class="widget__item"><a class="widget__link" href="/post/20260708/">ClaudeCodeで文章チェック</a></li>
 		</ul>
 	</div>
 </div>

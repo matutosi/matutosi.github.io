@@ -84,6 +84,23 @@ if (!doNotTrack) {
 	
 	<header class="list__header">
 		<h2 class="list__title post__title">
+			<a href="/post/20260327/" rel="bookmark">
+			忖度する生成AI
+			</a>
+		</h2>
+		<div class="list__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg><time class="meta__text" datetime="2026-03-27T00:00:00Z">March 27, 2026</time></div><div class="meta__item-categories meta__item"><svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg><span class="meta__text"><a class="meta__link" href="/categories/blog/" rel="category">blog</a>
+	</span>
+</div></div>
+	</header>
+	<div class="content list__excerpt post__content clearfix">
+		生成AIと対話していると，かなり忖度してくる． そのときに，「過大評価ではないですか」と聞くと，「ハッとさせられました。確かに、AIとしての私の反応が、浮ついたトーンになっていたかもしれません。失礼いたしました。客観的に、冷静に「足元」を見つめ直してみます。」と返事が来た．
+	</div>
+</article><article class="list__item post">
+	
+	<header class="list__header">
+		<h2 class="list__title post__title">
 			<a href="/post/20260305/" rel="bookmark">
 			AIでの画像生成：痒いところに手が届かない
 			</a>
@@ -189,18 +206,18 @@ start ms-cxh:localonly  https://www.youtube.com/watch?v=r0umX3bwAzo&amp;t=20s
 		概要 Nextcloud + Tailscale を組み合わせることで，DropBoxのようなオンラインストレージを自分でつくれるようだ．
  Nextcloud：オンラインストレージ Tailscale：VPN接続  まだちゃんとは使っていないが，動くようにはなった． ちゃんと使うときは別のPCにインストールするので，そのためのメモ．
 ホスト側の設定(Linuxのとき) Nextcloudのインストール方法は色々あるようだが，snapでのインストールが簡単みたい． snapがインストールされていないときは，次を実行する．
-sudo apt updatesudo apt install snapd Nextcloudをインストールする．
+sudo apt update sudo apt install snapd Nextcloudをインストールする．
 sudo snap install nextcloud ちょっと時間がかかるので待機する．
 インストールが終わったら，Nextcloudが動いているか確認する．
 snap services ifconfigが入っていないときは，インストールしておく
 sudo apt install net-tools ifconfigでIPアドレスを調べる． wlan0などの次の行の「inet 192.168.xxx.xxx」を確認しておく．
 ifconfig Tailscaleのインストールして，起動する．
-curl -fsSL https://tailscale.com/install.sh | shsudo tailscale up GitHubやGoogleなどのアカウントでサインインする．
+curl -fsSL https://tailscale.com/install.sh | sh sudo tailscale up GitHubやGoogleなどのアカウントでサインインする．
 Tailscaleの管理画面での設定する．
  「DNS」タブでMagicDNSを有効にする 「HTTPS Certificates」でHTTPSを有効にする  Tailscaleのドメイン名（例: &lt;machine_name&gt;.tail.ts.net）の取得
 &lt;machine_name&gt;とは，tailscaleのMachinesとDNSに表示される内容と同じ．
 Nextcloudの信頼できるドメイン設定とその他設定．
-sudo tailscale serve --bg --https=443 80sudo nextcloud.occ config:system:set overwriteprotocol --value &#39;https&#39;sudo nextcloud.
+sudo tailscale serve --bg --https=443 80 sudo nextcloud.occ config:system:set overwriteprotocol --value &#39;https&#39; sudo nextcloud.
 	</div>
 </article><article class="list__item post">
 	
@@ -255,23 +272,6 @@ sudo tailscale serve --bg --https=443 80sudo nextcloud.occ config:system:set ov
 		「Rによる自動化・効率化レシピ集」の英語版の企画書を海外の出版社にいくつか送ったが，いずれもだめだった．
  https://www.amazon.co.jp/dp/4627858310/  
 	</div>
-</article><article class="list__item post">
-	
-	<header class="list__header">
-		<h2 class="list__title post__title">
-			<a href="/post/20260121/" rel="bookmark">
-			新たな企画
-			</a>
-		</h2>
-		<div class="list__meta meta">
-<div class="meta__item-datetime meta__item">
-	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg><time class="meta__text" datetime="2026-01-21T00:00:00Z">January 21, 2026</time></div><div class="meta__item-categories meta__item"><svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg><span class="meta__text"><a class="meta__link" href="/categories/blog/" rel="category">blog</a>
-	</span>
-</div></div>
-	</header>
-	<div class="content list__excerpt post__content clearfix">
-		新たな企画が動き出すことが決まった． 当然のことだが，やれるときにやれることをやっておこう．
-	</div>
 </article>
 </main>
 
@@ -287,6 +287,7 @@ sudo tailscale serve --bg --https=443 80sudo nextcloud.occ config:system:set ov
 	<h4 class="widget__title">Recent Posts</h4>
 	<div class="widget__content">
 		<ul class="widget__list">
+			<li class="widget__item"><a class="widget__link" href="/post/20261210/">ClaudeCodeの予約実行</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20261125/">Claude in Chrome</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20261004/">家計調査</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20260927/">「生態学研究ハンドブック」</a></li>
@@ -296,7 +297,6 @@ sudo tailscale serve --bg --https=443 80sudo nextcloud.occ config:system:set ov
 			<li class="widget__item"><a class="widget__link" href="/post/20260818/">中途半端だった作業の再始動</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20260807/">自分で考えるClaudeCode</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20260709/">ggposter</a></li>
-			<li class="widget__item"><a class="widget__link" href="/post/20260708/">ClaudeCodeで文章チェック</a></li>
 		</ul>
 	</div>
 </div>

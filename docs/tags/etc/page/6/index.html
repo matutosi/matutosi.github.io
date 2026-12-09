@@ -85,6 +85,27 @@ if (!doNotTrack) {
 	
 	<header class="list__header">
 		<h2 class="list__title post__title">
+			<a href="/post/20250308/" rel="bookmark">
+			週間の縦型カレンダーを生成するアプリ
+			</a>
+		</h2>
+		<div class="list__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0C7 0 1 6 1 14s6 14 14 14 14-6 14-14S23 0 15 0zm0 25C9 25 4 20 4 14S9 3 15 3s11 5 11 11-5 11-11 11zm1-18h-2v8.4l6.8 4.4L22 18l-6-3.8V7z"/></svg><time class="meta__text" datetime="2025-03-08T00:00:00Z">March 08, 2025</time></div><div class="meta__item-categories meta__item"><svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2l1 2h8v11h-16v-13z"/></svg><span class="meta__text"><a class="meta__link" href="/categories/blog/" rel="category">blog</a>, <a class="meta__link" href="/categories/python/" rel="category">python</a>, <a class="meta__link" href="/categories/streamlit/" rel="category">streamlit</a>
+	</span>
+</div></div>
+	</header>
+	<div class="content list__excerpt post__content clearfix">
+		カレンダーは毎年週間の縦型のもので，自作のものを使っている． 市販品ではメモ欄が一番左にあるが，自分の好みである一番右にしている． また，定型の予定は事前にプログラムで書き込んでいた． 最近，Pythonを勉強しているので，TeX版をPythonに書き直した． だいたい求めるものができた．
+さらに，streamlitというwebアプリ作成のライブラリがあるので，web版にしてみた． 個人の好みはそれぞれなので，1月始まり・4月始まり，レイアウトの左寄せ・右寄せ，日曜日・月曜日始まり，1日の開始・終了時刻はweb版ではカスタマイズできるようにした．
+ https://vercal.streamlit.app/  定型の予定は以下の形式のエクセルファイルを作れば，繰り返してくれる．
+   period_start period_end week_of_day event_start event_end event except     2025-04-10 2025-07-10 wed 10:30 12:00 数学 2025-05-07;2025-05-14   2025-04-10 2025-07-10 mon 12:30 12:30 開始のみの予定     定型予定のファイルの詳細は以下を参照してほしい． コードもすべて公開している．
+ https://github.com/matutosi/vercal  使い方は，なんとなくわかりそうだとは思う． でも，説明はまだ全然なので今後整理していこう．
+	</div>
+</article><article class="list__item post">
+	
+	<header class="list__header">
+		<h2 class="list__title post__title">
 			<a href="/post/20250224/" rel="bookmark">
 			pivoteaとpivoteapy
 			</a>
@@ -226,6 +247,7 @@ GitHubのcoplilotもちょっと試してみた． これは，プログラム�
 	<h4 class="widget__title">Recent Posts</h4>
 	<div class="widget__content">
 		<ul class="widget__list">
+			<li class="widget__item"><a class="widget__link" href="/post/20261210/">ClaudeCodeの予約実行</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20261125/">Claude in Chrome</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20261004/">家計調査</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20260927/">「生態学研究ハンドブック」</a></li>
@@ -235,7 +257,6 @@ GitHubのcoplilotもちょっと試してみた． これは，プログラム�
 			<li class="widget__item"><a class="widget__link" href="/post/20260818/">中途半端だった作業の再始動</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20260807/">自分で考えるClaudeCode</a></li>
 			<li class="widget__item"><a class="widget__link" href="/post/20260709/">ggposter</a></li>
-			<li class="widget__item"><a class="widget__link" href="/post/20260708/">ClaudeCodeで文章チェック</a></li>
 		</ul>
 	</div>
 </div>
